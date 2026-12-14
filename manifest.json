@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "leewynne.intro-replay",
+  "name": "Intro Replay",
+  "version": "0.1.0",
+  "author": "leewynne",
+  "license": "MIT",
+  "description": "Replays the current theme background's intro video when you unlock or dismiss the screensaver.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
