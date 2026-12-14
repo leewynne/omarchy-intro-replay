@@ -1,5 +1,7 @@
 # Intro Replay
 
+![Intro Replay: unlock, the intro plays, then back to your wallpaper](preview.png)
+
 An [Omarchy](https://omarchy.org/) shell plugin that replays your theme's intro video when you come back to the desktop: after you **unlock**, and after you **dismiss the screensaver**.
 
 Omarchy themes such as Last Horizon ship an intro clip next to a background (`backgrounds/intros/<name>.mp4` beside `backgrounds/<name>.webp`). Omarchy plays it once per login and when you switch to that background. This plugin adds unlock and screensaver exit to that list. See the upstream request, [omacom/omarchy#17936](https://github.com/omacom/omarchy/discussions/17936).
@@ -56,3 +58,5 @@ omarchy plugin remove leewynne.intro-replay
 ## License
 
 MIT
+
+The preview image uses frames from the intro of the [Phonk theme](https://github.com/OldJobobo/omarchy-phonk-theme) by OldJobobo, MIT licensed.
