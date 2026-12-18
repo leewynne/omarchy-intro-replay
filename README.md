@@ -19,7 +19,7 @@ It is a background service with no bar widget, so there is nothing to place.
 It plays exactly the clip Omarchy itself would, under the same rules:
 
 - **Intros turned off** (`omarchy theme bg intro disable`): nothing plays.
-- **Animations turned off** (`omarchy toggle animations off`): nothing plays.
+- **Animations turned off** (`omarchy toggle animations off`): nothing plays. The first time this skips an intro after you log in, a notification offers a **Turn on animations** button, which turns them on and plays the intro. The plugin never turns animations on by itself, because the same toggle also controls blur and shadows.
 - **A background without an intro**, or a video background: nothing plays.
 
 At most one intro plays per return. Dismissing the screensaver at the lock screen waits for the unlock instead of playing behind the lock.
