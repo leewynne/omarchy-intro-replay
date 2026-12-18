@@ -29,7 +29,7 @@ At most one intro plays per return. Dismissing the screensaver at the lock scree
 Omarchy keeps the lock screen from third-party plugins, and its lock does not tell logind, so the plugin reads both moments from Hyprland:
 
 - **Screensaver.** The screensaver is a layer surface (`org.omarchy.screensaver`), and Hyprland's event socket announces when it closes.
-- **Lock.** A held session lock appears as `LOCK` in each monitor's `solitaryBlockedBy` list, the same signal Omarchy's wallpaper engine (OWE) uses. The plugin asks Hyprland's request socket for the monitor list once a second. It runs in process and spawns no command; Hyprland answers in about a millisecond.
+- **Lock.** A held session lock appears as `LOCK` in each monitor's `solitaryBlockedBy` list, the same signal Omarchy's wallpaper engine (OWE) uses. Once a second the plugin has Quickshell refresh its list of Hyprland's monitors and reads the lock from it. It runs in process and spawns no command; Hyprland answers in about a millisecond.
 
 Playback goes through `replay-intro.sh`, which resolves the clip with Omarchy's own `omarchy-theme-bg-boot-intro --resolve-enabled` and hands it to `owe intro`. If a future release renames that command, the script applies the same rules itself.
 
